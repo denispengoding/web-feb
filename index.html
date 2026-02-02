@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rachell</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body class="font-sans text-gray-800 bg-gray-100">
+
+<!-- NAVBAR -->
+<header class="sticky top-0 z-50 backdrop-blur bg-slate-900/90">
+  <nav class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4 text-white">
+
+    <!-- LOGO -->
+    <div class="text-2xl font-bold tracking-wide">Rachell</div>
+
+    <!-- BUTTON MOBILE -->
+    <button id="menu-btn" class="md:hidden">
+      <span class="material-symbols-outlined">menu</span>
+    </button>
+
+    <!-- MENU DESKTOP -->
+    <ul class="hidden md:flex gap-6">
+      <li><a href="#hero" class="hover:text-blue-400 transition">Home</a></li>
+      <li><a href="#about" class="hover:text-blue-400 transition">About Us</a></li>
+      <li><a href="#portofolio" class="hover:text-blue-400 transition">portofolio</a></li>
+      <li><a href="#kontak" class="hover:text-blue-400 transition">Kontak</a></li>
+      <li><a href="login.html" class="hover:text-blue-400 transition" >Login</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- MENU MOBILE -->
+  <div id="menu" class="hidden md:hidden bg-slate-800 px-6 pb-4 text-white">
+  <ul class="flex flex-col gap-4 text-right">
+    <li><a href="#hero" class="hover:text-blue-400 transition">Home</a></li>
+    <li><a href="about" class="hover:text-blue-400 transition">About Us</a></li> 
+    <li><a href="#portofolio" class="hover:text-blue-400 transition">portofolio</a></li>
+    <li><a href="#kontak" class="hover:text-blue-400 transition">kontak</a></li>
+    <li><a href="login.html" class="hover:text-blue-400 transition" >Login</a></li>
+  </ul>
+</div>
+</header>
+
+
+<!-- HERO -->
+<section
+  id="hero"
+  class="relative h-[85vh] bg-[url('img/bg.jpg')] bg-cover bg-center flex items-center justify-center"
+>
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative text-center px-4 max-w-3xl">
+    <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight">
+      Halo, Kami <span class="text-blue-400">Rachell Tim</span>
+    </h1>
+    <p class="text-gray-200 text-lg mb-8">
+    </p>
+  
+    <div class="flex flex-col items-center">
+      <a href="#about" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition">
+        Tentang Kami
+      </a>
+      <div class="mt-8 flex flex-wrap justify-center gap-6 text-sm text-white">
+        <div>
+            <span class="font-bold">50+</span> Project selesai
+        </div>
+        <div>
+            <span class="font-bold">10+</span> Client
+        </div>
+        <div>
+            <span class="font-bold">3+</span> Tahun Pengalaman
+        </div>
+    </div>
+    </div>
+</section>
+
+<!-- ABOUT US -->
+<section id="about" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+
+    <div>
+      <h2 class="text-3xl font-bold mb-4">About Us</h2>
+      <p class="text-gray-600 mb-4">
+        Kami adalah platform desain sepatu yang lahir dari apresiasi terhadap detail, karakter, dan estetika. Setiap desain yang kami tampilkan merepresentasikan keseimbangan antara kreativitas, fungsi, dan keanggunan yang tak lekang oleh waktu.
+        Website ini dibangun sebagai ruang inspirasi bagi para kreator dan pecinta desain sepatu yang menghargai kualitas. Dengan pendekatan visual yang bersih dan profesional, kami menghadirkan karya-karya yang dikurasi secara cermat untuk mencerminkan standar desain yang berkelas.
+      </p>
+      <p class="text-gray-600">
+        Kami percaya bahwa sepatu bukan sekadar produk, melainkan identitas. Melalui platform ini, kami berkomitmen untuk menampilkan desain yang memiliki nilai seni, konsistensi, dan karakter yang kuat.
+      </p>
+    </div>
+
+    <div class="bg-gray-100 p-6 rounded-lg shadow">
+      <h3 class="text-xl font-semibold mb-2">Visi Kami</h3>
+      <p class="text-gray-600">
+        Menjadi platform desain sepatu yang mengedepankan kualitas dan estetika.
+ Menghadirkan karya desain dengan karakter yang kuat dan bernilai seni.
+ Menjaga keseimbangan antara kreativitas dan fungsionalitas.
+ Menjadi sumber inspirasi bagi dunia desain sepatu klasik dan modern.
+ Menciptakan identitas desain yang timeless dan eksklusif.
+ Mengangkat detail sebagai elemen utama dalam setiap karya.
+ Menjadi standar baru dalam presentasi desain sepatu digital.
+ Mewakili keanggunan dan kepercayaan dalam satu platform.
+      </p>
+    </div>
+
+  </div>
+</section>
+          <!-- Layanan Kami -->
+<section class="px-6 py-16 bg-gray-100">
+        <h2 class="text-3xl font-bold text-center mb-10">Layanan Kami</h2>
+
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+
+
+            <!-- Web Development -->
+            <div class="bg-white p-8 rounded-xl shadow transition hover:shadow-xl hover:-translate-y-1">
+                <div class="w-12 h-12 mb-4 flex items-center justify-center rounded-lg bg-blue-100 text-blue-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M16 18l6-6-6-6M8 6l-6 6 6 6" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Premium Shoes
+                </h3>
+                <p class="text-gray-600">
+                Sepatu pilihan dengan kualitas terbaik, nyaman dipakai, dan desain modern untuk gaya harian
+                </p>
+            </div>
+
+
+            <!-- UI UX -->
+            <div class="bg-white p-8 rounded-xl shadow transition hover:shadow-xl hover:-translate-y-1">
+                <div class="w-12 h-12 mb-4 flex items-center justify-center rounded-lg bg-purple-100 text-purple-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9.75 17L3 21l4-7.25M14.25 17L21 21l-4-7.25M12 3v10" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Trendy Collection
+                </h3>
+                <p class="text-gray-600">
+                    Koleksi sepatu terbaru yang selalu update mengikuti tren fashion masa kini.
+                </p>
+            </div>
+
+
+            <!-- Maintenance -->
+            <div class="bg-white p-8 rounded-xl shadow transition hover:shadow-xl hover:-translate-y-1">
+                <div class="w-12 h-12 mb-4 flex items-center justify-center rounded-lg bg-green-100 text-green-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 8v4l3 3M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Guaranteed Quality</h3>
+                <p class="text-gray-600">
+                Setiap produk melewati proses seleksi ketat demi kualitas dan kepuasan pelanggan dan Ketahanan produk.
+                </p>
+            </div>
+
+
+        </div>
+    </section>
+
+<!-- PORTOFOLIO -->
+<section id="portofolio" class="px-6 py-16 bg-gray-100">
+    <h2 class="text-3xl font-bold text-center mb-10">Portofolio</h2>
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white rounded-xl shadow overflow-hidden trasition hover:shadow-xl hover:-translate-y-1">
+        <img src="img/1.jpg" alt="Sneakers Store Website" class="w-full h-45 object-cover">
+
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">Sneakers Store Website</h3>
+          <p class="text-gray-600 mb-3">Website penjualan sneakers dengan tampilan modern dan navigasi yang mudah digunakan.</p>
+          <p class="text-sm text-gray-600">
+            Tech :
+            <span 
+            class="inline-flex items-center rounded-md bg-red-400/10 px-2 py-1 text-xs font-medium text-red-400 inset-ring inset-ring-red-400/20">HTMl</span>
+            <span 
+            class="inline-flex items-center rounded-md bg-yellow-400/10 px-2 py-1 text-xs font-medium text-yellow-500 inset-ring inset-ring-yellow-400/20">Tailwind</span>
+            <span 
+            class="inline-flex items-center rounded-md bg-green-400/10 px-2 py-1 text-xs font-medium text-green-400 inset-ring inset-ring-green-500/20">CSS</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow overflow-hidden trasition hover:shadow-xl hover:-translate-y-1">
+        <img src="img/2.jpg" alt="Company Profile Website" class="w-full h-45 object-cover">
+
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">Fashion Shoes Website</h3>
+          <p class="text-gray-600 mb-3">Web penjualan sepatu fashion yang menampilkan katalog produk secara elegan.</p>
+          <p class="text-sm text-gray-600">
+            Tech :
+            <span 
+            class="inline-flex items-center rounded-md bg-red-400/10 px-2 py-1 text-xs font-medium text-red-400 inset-ring inset-ring-red-400/20">HTMl</span>
+            <span 
+            class="inline-flex items-center rounded-md bg-yellow-400/10 px-2 py-1 text-xs font-medium text-yellow-500 inset-ring inset-ring-yellow-400/20">Tailwind</span>
+            <span 
+            class="inline-flex items-center rounded-md bg-green-400/10 px-2 py-1 text-xs font-medium text-green-400 inset-ring inset-ring-green-500/20">CSS</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow overflow-hidden trasition hover:shadow-xl hover:-translate-y-1">
+        <img src="img/5.jpg" alt="Company Profile Website" class="w-full h-45 object-cover">
+
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">Premium Shoes Shop</h3>
+          <p class="text-gray-600 mb-3">Website toko sepatu premium dengan fokus pada visual produk dan kenyamanan pengguna.</p>
+          <p class="text-sm text-gray-600">
+            Tech :
+            <span 
+            class="inline-flex items-center rounded-md bg-red-400/10 px-2 py-1 text-xs font-medium text-red-400 inset-ring inset-ring-red-400/20">HTMl</span>
+            <span 
+            class="inline-flex items-center rounded-md bg-yellow-400/10 px-2 py-1 text-xs font-medium text-yellow-500 inset-ring inset-ring-yellow-400/20">Tailwind</span>
+            <span 
+            class="inline-flex items-center rounded-md bg-green-400/10 px-2 py-1 text-xs font-medium text-green-400 inset-ring inset-ring-green-500/20">CSS</span>
+          </p>
+        </div>
+      </div>
+    </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak" class="px-6 py-16 bg-white">
+      <h2 class="text-3xl font-bold text-center mb-10">kontak</h2>
+      <form name="nameForm" onsubmit="return validateForm()" method="post"
+            class="max-w-xl mx-auto bg-gray-100 p-8 rounded-xl shadow space-y-4">
+            <input name="name" type="text" placeholder="Nama"
+                class="w-full px-4 py-3 rounded-lg border focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200">
+
+
+            <input name="email" type="email" placeholder="Email"
+                class="w-full px-4 py-3 rounded-lg border focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200">
+
+
+            <textarea rows="4" placeholder="Pesan"
+                class="w-full px-4 py-3 rounded-lg border focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200"></textarea>
+
+
+            <button type="submit"
+                class="w-full bg-blue-600 hover:bg-blue-500 active:bg-blue-700 text-white py-3 rounded-lg font-semibold transition">
+                Kirim Pesan
+            </button>  
+        </form>
+
+        <script>
+          const btn = document.getElementById("menu-btn");
+          const menu = document.getElementById("menu");
+
+          btn.addEventListener("click", () => {
+          menu.classList.toggle("hidden");
+          });
+        </script>
+
+
+        <script>
+        function validateForm() {
+            let nama = document.forms["nameForm"]["name"].value;
+            let email = document.forms["nameForm"]["email"].value;
+
+
+            if (nama == "") {
+                alert("Kolom nama harus diisi");
+                return false;
+            }
+
+
+            if (email == "") {
+                alert("Kolom email harus diisi");
+                return false;
+            }
+        }
+    </script>
+
+<script>
+        document.forms["nameForm"].addEventListener("submit", function (e) {
+            if (validateForm() === false) {
+                e.preventDefault();
+                return;
+            }
+
+
+            e.preventDefault();
+
+
+            const nama = document.forms["nameForm"]["name"].value;
+            const email = document.forms["nameForm"]["email"].value;
+            const pesan = document.forms["nameForm"].querySelector("textarea").value;
+
+
+            const data = {
+                nama: nama,
+                email: email,
+                pesan: pesan
+            };
+
+
+            let listData = JSON.parse(localStorage.getItem("pesan")) || [];
+            listData.push(data);
+            localStorage.setItem("pesan", JSON.stringify(listData));
+
+
+            alert("pesan berhasil di kirim");
+            this.reset();
+
+            document.forms["nameForm"].reset();
+        });
+    </script>
+
+    </body>
+</html>
